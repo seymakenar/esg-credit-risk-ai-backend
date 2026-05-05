@@ -100,3 +100,6 @@ The system combines predictive modeling, explainability techniques, and AI-assis
 * The system is designed to be extendable into an API-based architecture
 
 ---
+
+## Frontend Repository
+https://github.com/seymakenar/esg-credit-risk-ai-frontend
